@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+	<title>Responsive Layout</title>
+</head>
+<body>
+<!--Nav bar-->
+<nav class="navbar navbar-expand-sm bg-dark">
+  <ul class="navbar-nav">
+    <li class="nav-item">
+      <a class="nav-link disabled  " href="#">Project Name</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link active text-light " href="#" >Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link disabled " href="#">About</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link disabled  " href="#">Contact</a>
+    </li>
+   </ul>
+  <ul class="navbar-nav ml-auto">
+   	<li class="nav-item ">
+      <a class="nav-link disabled  " href="#">Logged in as Username</a>
+    </li>
+   </ul> 
+</nav>
+
+
+
+<!--Setting vertical Navbar-->
+<div class="container-fluid">
+<div class="row p-2 ">
+      <!-- Sidebar -->
+      <nav class="col-md-3 col-lg-2 bg-light d-flex flex-column vh-100 mb-4">
+        <ul class="nav flex-column">
+        	<li class="nav-item">
+        		<a class="nav-link text-dark" href="#">SIDE BAR</a>
+        	</li>
+          	<li class="nav-item">
+            	<a class="nav-link active bg-primary text-white" href="#">Link </a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link</a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link </a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link</a>
+          	</li>
+
+          	<li class="nav-item">
+        		<a class="nav-link text-dark" href="#">SIDE BAR</a>
+        	</li>
+          	<li class="nav-item">
+            	<a class="nav-link active" href="#">Link </a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link</a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link </a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link</a>
+          	</li>
+
+          	<li class="nav-item">
+        		<a class="nav-link text-dark" href="#">SIDE BAR</a>
+        	</li>
+          	<li class="nav-item">
+            	<a class="nav-link " href="#">Link </a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link</a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link </a>
+          	</li>
+          	<li class="nav-item">
+            	<a class="nav-link" href="#">Link</a>
+          	</li>
+          
+        </ul>
+      </nav>
+      
+
+      <!-- Main Content -->
+      <main class="col-md-9 col-lg-10">
+        <div class="jumbotron">
+		<div class="container">
+  				<h1 ><b>Hello, World!</b></h1>
+  				<p class="lead">This is a template for a simple marketing informational website. It includes a large callout called the hero unit and three supporting pieces of content.Use it as a starting point to create somhing more unique</p>
+  
+  			<button type="button" class="btn btn-info btn-md" href="#" data-toggle="modal" data-target="#myModal">Learn more
+  			<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  			<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+			</svg></button>
+
+  			<div class="modal" id= "myModal" tabindex="-1">
+  				<div class="modal-dialog">
+    				<div class="modal-content">
+      					<div class="modal-header">
+        					<h5 class="modal-title">Modal title</h5>
+        					<button type="button" class="close" data-dismiss="modal">&times;</button></button>
+      					</div>
+      					<div class="modal-body">
+        					<p>Modal body text goes here.</p>
+      					</div>
+      					<div class="modal-footer">
+        					<button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+        					<button type="button" class="btn btn-primary">Save changes</button>
+      					</div>
+    				</div>
+  				</div>
+			</div>
+			</div>
+		</div>
+
+<div class="row">
+	<div class="col-md-4">
+		<h1>Heading</h1>
+		<p> ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+		<button type="button" class="btn btn btn-light btn-outline-dark btn-md">View details
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  		<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/></svg></button>
+	</div>
+	<div class="col-md-4">
+		<h1>Heading</h1>
+		<p> ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+		<button type="button" class="btn btn btn-light btn-outline-dark btn-md">View details
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  		<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/></svg></button>
+	</div>
+	<div class="col-md-4">
+		<h1>Heading</h1>
+		<p> ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+		<button type="button" class="btn btn btn-light btn-outline-dark btn-md">View details
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  		<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/></svg></button>
+	</div>
+</div><br><br>
+<div class="row">
+	<div class="col-md-4">
+		<h1>Heading</h1>
+		<p> ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+	</div>
+	<div class="col-md-4">
+		<h1>Heading</h1>
+		<p> ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+	</div>
+	<div class="col-md-4">
+		<h1>Heading</h1>
+		<p> ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+		consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+	</div>
+</div>
+
+
+      </main>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+  	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+	<title>Signup Form</title>
+</head>
+<body class="bg-primary">
+	<div class="container ">
+		<div class="card-deck mt-5 ">
+		<div class="card ">
+			<div class="card-body">
+				<h1>Sign Up</h1>
+				<p>Please fill in this form to create an account</p>
+				
+         
+         <form>
+  			<div class="row">
+    			<div class="col col-lg-6 col-sm-6 col-12">
+      			<input type="text" class="form-control mt-sm-2 mb-sm-2 bg-light border-0" placeholder="Enter firstname" name="fname">
+    			</div>
+    			<div class="col ">
+      			<input type="password" class="form-control  mt-3 mt-lg-2 mt-sm-2 mb-sm-2 bg-light border-0" placeholder="Enter lastname" name="lname">
+    			</div>
+  			</div>
+		</form>
+
+         <form class="form-group">
+         	<input type="email" name="email" class = " form-control  mt-3 mb-lg-2 bg-light border-0" placeholder="Email">
+         	<input type="password" name="email" class = " form-control mt-3 mb-lg-2 bg-light border-0" placeholder="Password">
+         	<input type="password" name="email" class = " form-control mt-3 mb-lg-2 bg-light border-0" placeholder="Confirm Password">
+        </form>
+
+        <div class="form-group form-check">
+      	<label class="form-check-label">
+        <input class="form-check-input" type="checkbox" name="remember"> I accept the Terms of use &amp; Privacy Policy
+      	</label>
+    	</div>
+    	<button type="submit" class="btn btn-primary btn-lg">Submit</button>
+
+      
+			</div>
+			
+		</div>
+			
+		</div>
+
+
+
+
+
+		<p class="text-light text-center">Already have an account?
+			<a href="#"class="link-light text-light">Login Here</a></p>
+	</div>
+
+</body>
+</html>
